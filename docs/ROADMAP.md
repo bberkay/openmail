@@ -6,10 +6,12 @@
 Current development progress for Openmail `v0.0.1-alpha0`:
 
 ## App
+- [x] ~~Windows support~~
 - [x] ~~macOS support~~
 - [ ] Minimize to tray
 
 ## Server
+- [x] ~~Windows support~~
 - [x] ~~macOS support~~
 - [ ] Server monitoring dashboard
 
